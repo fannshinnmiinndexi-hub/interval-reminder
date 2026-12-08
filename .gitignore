@@ -1,0 +1,7 @@
+# Made on your computer, or built
+IntervalReminder.settings.json
+*.exe
+*.zip
+*.lnk
+*.mp3
+__pycache__/
