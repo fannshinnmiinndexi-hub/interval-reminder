@@ -1,5 +1,7 @@
 # Interval Reminder
 
+English | [中文](README.zh.md)
+
 <p>
   <a href="https://github.com/fannshinnmiinndexi-hub/interval-reminder/releases/latest"><img alt="Version 1.0.0" src="https://img.shields.io/badge/version-1.0.0-d97757?style=flat-square"></a>
   <img alt="Windows 10 and 11, portable" src="https://img.shields.io/badge/Windows-10%20%7C%2011%2C%20portable-3b82c4?style=flat-square">
